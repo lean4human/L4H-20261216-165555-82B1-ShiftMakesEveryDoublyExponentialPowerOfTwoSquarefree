@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-165555-82B1-ShiftMakesEveryDoublyExponentialPowerOfTwoSquarefree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f90ecdd70a7cd817cc2ef2db7eb5d13196adb59f2d281b31700b089be2933c43",
+      "source": {
+        "revision": "8cb06c7c35b09517cc5536c4a650d4985443e67a",
+        "path": "README.md",
+        "sha256": "79a6b938172b03029d648def9431a0555c7018d30944333fb2aa1b69d048c78f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 111, in the paragraph beginning “There are difficulties in formulating a reasonable conjecture for infinite sequences”, the follow-up asking whether a shift makes every term squarefree.",
+        "prior_credit": "Paul Erdős posed the question in his 1980 survey. Formal Conjectures records the natural-number formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a single $n\\in\\mathbb{N}$ such that $n+2^{2^k}$ is squarefree for every $k\\in\\mathbb{N}$?",
+          "title": "A shift making every doubly exponential power of two squarefree (Erdős Problem 1209)",
+          "value": "Fix a single shift of the doubly exponential powers of two and ask whether every shifted term is squarefree."
+        },
+        "zh": {
+          "statement": "是否存在同一个 $n\\in\\mathbb{N}$，使得对每个 $k\\in\\mathbb{N}$，$n+2^{2^k}$ 都是平方自由数？",
+          "title": "使二的双指数幂每项都为平方自由数的平移（埃尔德什问题 1209）",
+          "value": "形式化同一平移量下二的双指数幂的每一项均为平方自由数的存在性问题。"
+        }
+      }
+    }
+  }
 }
